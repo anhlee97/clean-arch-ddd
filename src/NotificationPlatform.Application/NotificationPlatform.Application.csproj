@@ -1,0 +1,7 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup><RootNamespace>NotificationPlatform.Application</RootNamespace></PropertyGroup>
+  <ItemGroup>
+    <ProjectReference Include="../NotificationPlatform.Domain/NotificationPlatform.Domain.csproj" />
+    <ProjectReference Include="../NotificationPlatform.Contracts/NotificationPlatform.Contracts.csproj" />
+  </ItemGroup>
+</Project>
